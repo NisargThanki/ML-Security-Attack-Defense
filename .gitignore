@@ -1,0 +1,10 @@
+# Dataset (download GTSRB separately)
+gtsrb/
+data/
+*.rar
+*.zip
+*.docx
+
+.ipynb_checkpoints/
+__pycache__/
+.env
